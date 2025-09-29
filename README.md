@@ -84,10 +84,10 @@ Open `Titanic_EDA_Report.pdf` to read the full findings with visuals and comment
 
 ## 🤝 Credits
 
-Dataset Source: [Kaggle - Titanic: Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic)
-Author: *Harikishan S.P*
-Email: hk9070689@gmail.com
-Date: September 29, 2025
+* Dataset Source: [Kaggle - Titanic: Machine Learning from Disaster](https://www.kaggle.com/competitions/titanic)
+* Author: *Harikishan S.P*
+* Email: hk9070689@gmail.com
+* Date: September 29, 2025
 
 ---
 
@@ -98,4 +98,5 @@ Date: September 29, 2025
 * Handle missing values with advanced imputation techniques
 
 ---
+
 
